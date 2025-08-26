@@ -57,7 +57,7 @@ project/
     App.tsx           # Main dashboard UI
     MQTTLiveData.tsx  # Live MQTT data component
     DeviceDataChart.tsx # Device data chart
-    ...
+    ....
   server/
     index.js          # Express backend/API
     awsConfig.js      # AWS SDK config

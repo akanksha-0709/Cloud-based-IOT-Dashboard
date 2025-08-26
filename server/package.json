@@ -1,0 +1,15 @@
+{
+  "name": "iot-dashboard-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mqtt": "^5.0.0",
+    "aws-sdk": "^2.1480.0",
+    "cors": "^2.8.5"
+  }
+}
